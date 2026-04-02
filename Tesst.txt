@@ -1,1 +1,2 @@
 This is a test. We are using git.
+This is just a new line.
